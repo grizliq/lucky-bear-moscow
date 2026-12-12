@@ -862,3 +862,34 @@ main{width:min(1200px,calc(100% - 48px));margin-inline:auto}
   .games-catalog .game-review { gap: 12px; }
   .games-catalog .game-review-grid { gap: 12px; }
 }
+
+.login-guide nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+.login-guide nav a {
+  background: #e2edfa;
+  color: #1557a0;
+  border-radius: 12px;
+  padding: 11px 15px;
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+}
+.login-guide nav a:hover, .login-guide nav a:focus-visible {
+  text-decoration: underline;
+}
+.login-guide section { scroll-margin-top: 105px; padding-block: 24px; }
+.login-guide section p, .login-guide blockquote {
+  line-height: 1.6;
+  margin: 12px 0 0;
+  overflow-wrap: anywhere;
+}
+.login-guide blockquote {
+  background: #e2edfa;
+  color: #10243a;
+  border-left: 4px solid #2589ff;
+  padding: 16px 20px;
+}
