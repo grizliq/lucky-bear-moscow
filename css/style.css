@@ -893,3 +893,26 @@ main{width:min(1200px,calc(100% - 48px));margin-inline:auto}
   border-left: 4px solid #2589ff;
   padding: 16px 20px;
 }
+
+.lb-bonus-cards__grid a { text-decoration: none; }
+.lb-bonus-cards__grid a:is(:hover, :focus-visible) {
+  outline: 3px solid #2589ff;
+  outline-offset: 3px;
+}
+.bonus-guide section {
+  padding-block: 24px;
+  scroll-margin-top: 100px;
+}
+.bonus-guide :is(p, dd) { line-height: 1.6; margin: 10px 0 0; }
+.bonus-guide dl { margin: 16px 0 0; }
+.bonus-guide dt { font-weight: 700; margin-top: 16px; }
+.bonus-guide dd { margin-top: 4px; color: #334964; }
+.bonus-guide aside {
+  margin-block: 20px;
+  padding: clamp(16px, 3vw, 28px);
+  border-radius: 16px;
+  background: #e2edfa;
+  color: #10243a;
+}
+.bonus-guide aside strong { color: #1557a0; }
+.bonus-guide h1 { overflow-wrap: anywhere; }
